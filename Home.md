@@ -10,11 +10,11 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Nome: XXXXXX
 #### Líder: XXXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+* ANA CAROLINA SOUSA DIAS - [linasdias](https://github.com/linasdias)
+* ALEXANDRE JOSE CANTUARIA MONTEIRO ROSA FILHO - [alexjmrf](https://github.com/alexjmrf)
+* GABRIEL DANTAS DOS SANTOS - [nyxoop2](https://github.com/nyxoop2)
+* ISABELA MARTINS MELO - [belamartinsm](https://github.com/belamartinsm)
+* THIAGO SANTOS BRITO - [Thiago-exe](https://github.com/Thiago-exe)
 
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/XXXXXX)
