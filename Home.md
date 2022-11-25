@@ -21,11 +21,11 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Nome: XXXXXX
 #### Líder: XXXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+* MATHEUS LUIS WEBBER - [Mathwebb](https://github.com/Mathwebb)
+* JARDESSON RIBEIRO DOS SANTOS - [jardessonribeiroTI](https://github.com/jardessonribeiroTI)
+* FELIPE SANTIAGO GAMA - [felipes4ntiago](https://github.com/felipes4ntiago)
+* PEDRO HENRYQUE NERY DE OLIVEIRA - [Pedro-H-Nery](https://github.com/Pedro-H-Nery)
+* JOAO GABRIEL FERNANDES BRANDAO - [jgbrands](https://github.com/jgbrands)
 
 
 ## EQUIPE 3 - (https://github.com/ES2-UFPI/XXXXXX)
