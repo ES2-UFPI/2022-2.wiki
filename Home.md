@@ -18,7 +18,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome: XXXXXX
+#### Nome: Parças de Webber
 #### Líder: XXXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
 * MATHEUS LUIS WEBBER - [Mathwebb](https://github.com/Mathwebb)
