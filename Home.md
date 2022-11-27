@@ -32,11 +32,11 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Nome: XXXXXX
 #### Líder: XXXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+* ANA LETICIA RODRIGUES DE OLIVEIRA - [Let0210](https://github.com/Let0210)
+* ANDERSON FELIPE DA SILVA PEREIRA - [Andisu07](https://github.com/Andisu07)
+* FRANCISCO CAIO FEITOSA SILVA - [caiofeitosa7](https://github.com/caiofeitosa7)
+* JOAO VICTOR DE ARAUJO SILVA - [jaovctr](https://github.com/jaovctr)
+* MARIA CLARA ALVES COELHO - [coelhomca](https://github.com/coelhomca)
 
 
 ## EQUIPE 4 - (https://github.com/ES2-UFPI/XXXXXX)
