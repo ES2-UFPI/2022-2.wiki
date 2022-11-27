@@ -29,7 +29,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 
 ## EQUIPE 3 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome: XXXXXX
+#### Nome: Ctrl.dev
 #### Líder: XXXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
 * ANA LETICIA RODRIGUES DE OLIVEIRA - [Let0210](https://github.com/Let0210)
