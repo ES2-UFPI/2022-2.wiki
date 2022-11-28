@@ -43,11 +43,10 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Nome: XXXXXX
 #### Líder: XXXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+* JOAO VICTOR MELO DA SILVA  - [m3l4o](https://github.com/m3l4o)
+* LUCAS BANDEIRA MIRANDA - [Lucasbanmir](https://github.com/Lucasbanmir)
+* VITOR MELO LOPES - [Vitin-m](https://github.com/vitin-m)
+* WESLEY VITOR BARBOSA BRANDAO - [Alpha11000](https://github.com/alpha11000)
 
 
 ## EQUIPE 5 - (https://github.com/ES2-UFPI/XXXXXX)
