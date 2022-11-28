@@ -6,8 +6,8 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 # Times de Desenvolvimento. 
 
-## EQUIPE 1 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome: XXXXXX
+## EQUIPE 1 - (https://github.com/ES2-UFPI/Plague.me)
+#### Nome: Os Farsantes
 #### Líder: XXXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
 * ANA CAROLINA SOUSA DIAS - [linasdias](https://github.com/linasdias)
