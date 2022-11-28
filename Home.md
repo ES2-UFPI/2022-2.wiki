@@ -40,7 +40,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 
 ## EQUIPE 4 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome: XXXXXX
+#### Nome: Hefesto
 #### Líder: XXXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
 * JOAO VICTOR MELO DA SILVA  - [M3l4o](https://github.com/m3l4o)
