@@ -50,14 +50,13 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 
 ## EQUIPE 5 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome: XXXXXX
+#### Nome: Off-5
 #### Líder: XXXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+* DAVI JOSÉ CUNHA SANTOS - [DJ](https://github.com/Dex64ter)
+* ILDEFONSO AMORIM DE SOUZA BRAGA MURY - [Idel](https://github.com/idelidelidel)
+* LUCAS MATOS DA CRUZ - [Luscas](https://github.com/lucasmatosc)
+* RIAN GALATAS MACEDO BRANDAO - [Rian](https://github.com/XXXX)
 
 
 ## EQUIPE 6 - (https://github.com/ES2-UFPI/XXXXXX)
