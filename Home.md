@@ -43,8 +43,8 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 #### Nome: XXXXXX
 #### Líder: XXXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
-* JOAO VICTOR MELO DA SILVA  - [m3l4o](https://github.com/m3l4o)
-* LUCAS BANDEIRA MIRANDA - [Lucasbanmir](https://github.com/Lucasbanmir)
+* JOAO VICTOR MELO DA SILVA  - [M3l4o](https://github.com/m3l4o)
+* LUCAS BANDEIRA MIRANDA - [Lucasbanmir](https://github.com/lucasbanmir)
 * VITOR MELO LOPES - [Vitin-m](https://github.com/vitin-m)
 * WESLEY VITOR BARBOSA BRANDAO - [Alpha11000](https://github.com/alpha11000)
 
