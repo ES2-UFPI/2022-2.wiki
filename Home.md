@@ -56,7 +56,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * DAVI JOSÉ CUNHA SANTOS - [DJ](https://github.com/Dex64ter)
 * ILDEFONSO AMORIM DE SOUZA BRAGA MURY - [Idel](https://github.com/idelidelidel)
 * LUCAS MATOS DA CRUZ - [Luscas](https://github.com/lucasmatosc)
-* RIAN GALATAS MACEDO BRANDAO - [Rian](https://github.com/XXXX)
+* RIAN GALATAS MACEDO BRANDAO - [Rian](https://github.com/rianteam22)
 
 
 ## EQUIPE 6 - (https://github.com/ES2-UFPI/XXXXXX)
