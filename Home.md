@@ -60,14 +60,14 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 
 ## EQUIPE 6 - (https://github.com/ES2-UFPI/XXXXXX)
-#### Nome: XXXXXX
+#### Nome: NorDevs
 #### Líder: XXXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
-* XXX_NOME_XXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+* CARLOS SAVIO FONTENELE REIS - [csfr7](https://github.com/csfr7)
+* GABRIEL REIS ALENCAR NUNES - [usernamegran](https://github.com/usernamegran)
+* TABITA LOPES RIBEIRO - [tabitaribeiro](https://github.com/tabitaribeiro)
+* VICENTE CLEYTON GONCALVES DE SOUSA CARVALHO - [vicenttcarvalho](https://github.com/vicenttcarvalho)
+
 
 
 
