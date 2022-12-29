@@ -17,7 +17,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * THIAGO SANTOS BRITO - [Thiago-exe](https://github.com/Thiago-exe)
 
 
-## EQUIPE 2 - (https://github.com/ES2-UFPI/XXXXXX)
+## EQUIPE 2 - (https://github.com/ES2-UFPI/Seyfert)
 #### Nome: Parças de Webber
 #### Líder: XXXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
