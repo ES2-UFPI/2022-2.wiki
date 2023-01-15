@@ -39,7 +39,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * MARIA CLARA ALVES COELHO - [coelhomca](https://github.com/coelhomca)
 
 
-## EQUIPE 4 - (https://github.com/ES2-UFPI/XXXXXX)
+## EQUIPE 4 - (https://github.com/ES2-UFPI/WiseBuilder)
 #### Nome: Hefesto
 #### Líder: XXXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
