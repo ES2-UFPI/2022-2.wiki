@@ -30,7 +30,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 3 - (https://github.com/ES2-UFPI/XXXXXX)
 #### Nome: Ctrl.dev
-#### Líder: XXXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+#### Líder: JOAO VICTOR DE ARAUJO SILVA - [jaovctr](https://github.com/jaovctr)
 #### Membros:
 * ANA LETICIA RODRIGUES DE OLIVEIRA - [Let0210](https://github.com/Let0210)
 * ANDERSON FELIPE DA SILVA PEREIRA - [Andisu07](https://github.com/Andisu07)
