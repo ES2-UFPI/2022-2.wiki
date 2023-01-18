@@ -28,7 +28,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * JOAO GABRIEL FERNANDES BRANDAO - [jgbrands](https://github.com/jgbrands)
 
 
-## EQUIPE 3 - (https://github.com/ES2-UFPI/XXXXXX)
+## EQUIPE 3 - (https://github.com/ES2-UFPI/AjudaAi)
 #### Nome: Ctrl.dev
 #### Líder: JOAO VICTOR DE ARAUJO SILVA - [jaovctr](https://github.com/jaovctr)
 #### Membros:
