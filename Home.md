@@ -51,7 +51,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 5 - (https://github.com/ES2-UFPI/KoobI)
 #### Nome: Off-5
-#### Líder: XXXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
+#### Líder: Davi José - [Dex64ter](https://github.com/Dex64ter)
 #### Membros:
 * DAVI JOSÉ CUNHA SANTOS - [DJ](https://github.com/Dex64ter)
 * ILDEFONSO AMORIM DE SOUZA BRAGA MURY - [Idel](https://github.com/idelidelidel)
