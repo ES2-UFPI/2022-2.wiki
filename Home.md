@@ -19,7 +19,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 2 - (https://github.com/ES2-UFPI/Seyfert)
 #### Nome: Parças de Webber
-#### Líder: JARDESSON RIBEIRO DOS SANTOS - [jardessonribeiroTI](https://github.com/jardessonribeiroTI)
+#### Líder: PEDRO HENRYQUE NERY DE OLIVEIRA - [Pedro-H-Nery](https://github.com/Pedro-H-Nery)
 #### Membros:
 * MATHEUS LUIS WEBBER - [Mathwebb](https://github.com/Mathwebb)
 * JARDESSON RIBEIRO DOS SANTOS - [jardessonribeiroTI](https://github.com/jardessonribeiroTI)
