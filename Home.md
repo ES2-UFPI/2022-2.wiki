@@ -30,7 +30,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 3 - (https://github.com/ES2-UFPI/AjudaAi)
 #### Nome: Ctrl.dev
-#### Líder: JOAO VICTOR DE ARAUJO SILVA - [jaovctr](https://github.com/jaovctr)
+#### Líder: ANDERSON FELIPE DA SILVA PEREIRA - [Andisu07](https://github.com/Andisu07)
 #### Membros:
 * ANA LETICIA RODRIGUES DE OLIVEIRA - [Let0210](https://github.com/Let0210)
 * ANDERSON FELIPE DA SILVA PEREIRA - [Andisu07](https://github.com/Andisu07)
