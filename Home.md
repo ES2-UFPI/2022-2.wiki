@@ -41,7 +41,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 ## EQUIPE 4 - (https://github.com/ES2-UFPI/WiseBuilder)
 #### Nome: Hefesto
-#### Líder: JOAO VICTOR MELO DA SILVA  - [M3l4o](https://github.com/m3l4o)
+#### Líder: VITOR MELO LOPES - [Vitin-m](https://github.com/vitin-m)
 #### Membros:
 * JOAO VICTOR MELO DA SILVA  - [M3l4o](https://github.com/m3l4o)
 * LUCAS BANDEIRA MIRANDA - [Lucasbanmir](https://github.com/lucasbanmir)
